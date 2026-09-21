@@ -1,0 +1,6 @@
+langgraph>=1.2
+langchain>=1.4
+langchain-openai>=1.6
+pygithub>=2.5
+python-dotenv>=1.0
+pytest>=8.0
