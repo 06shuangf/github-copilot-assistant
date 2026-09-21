@@ -2,7 +2,7 @@
 
 一个基于 **GLM + LangGraph** 的单 Agent 应用：用自然语言查询 GitHub 仓库、Issue、PR 和用户动态，Agent 自动决定调用哪些 GitHub 工具并以中文/英文回答。
 
-> 求职作品集项目一（单 Agent 示例）。项目二见 `mini-dev-team`（多 Agent 开发团队）。
+> 单 Agent 示例（LangGraph ReAct + 工具调用）。姊妹项目 `mini-dev-team`（多 Agent 开发团队）见：https://github.com/06shuangf/mini-dev-team
 > 架构细节与设计决策：[ARCHITECTURE.md](ARCHITECTURE.md)
 
 ## 它能做什么
