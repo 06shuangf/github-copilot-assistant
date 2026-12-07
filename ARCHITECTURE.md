@@ -64,7 +64,7 @@ def search_repos(query: str, limit: int = 5, *, settings=None) -> str:
 
 ### 3.3 可选认证降级（`config.py`）
 
-`GITHUB_TOKEN` 缺失时自动降级为匿名访问（公共数据 + 低速率限制），启动时明示当前模式。演示场景（面试官 clone 后直接跑）的门槛降到只需一个 GLM key。
+`GITHUB_TOKEN` 缺失时自动降级为匿名访问（公共数据 + 低速率限制），启动时明示当前模式。匿名访问降低公开演示的配置门槛，但仍需 GLM key。
 
 ### 3.4 Settings 注入而非全局读环境
 
